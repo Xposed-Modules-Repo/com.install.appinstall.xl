@@ -1,4 +1,4 @@
-# [更名] 安装防护模块（com.install.appinstall.xl）
+# 安装防护模块（com.install.appinstall.xl）
 
 基于 Android 底层 Hook 技术的安装防护模块[原:伪造安装模块]，实现应用虚假安装数据，拦截应用恶意的应用安装检测，绕过强制安装限制，保护应用列表隐私。
 
@@ -25,11 +25,7 @@
 - 便捷使用：支持 LSPatch 非 ROOT 方案
 - 整治跳转：拦截恶意间唤起应用和网页跳转
 - 限制破除：解除截屏/录屏限制和界面锁定
-<img alt="安装防护模块7" src="https://github.com/user-attachments/assets/113f412f-65c8-4c33-8a49-40b1e92e519b" />
-<img alt="安装防护模块8" src="https://github.com/user-attachments/assets/78fbf8c9-b75d-4276-882d-d35a6c88d86f" />
-<img alt="安装防护模块9" src="https://github.com/user-attachments/assets/9373d1f3-fc50-4543-976f-4df6079964e9" />
-<img alt="安装防护模块10" src="https://github.com/user-attachments/assets/d9631f3b-40b8-4577-b999-bcab4844a7ee" />
-<img alt="安装防护模块11" src="https://github.com/user-attachments/assets/02f89c9d-1e6c-46e4-9382-09c7e2941223" />
+<img width="1898" height="1920" alt="主com install appinstall xl_edited" src="https://github.com/user-attachments/assets/ff3764fc-284f-44fa-82f1-e3468c3b4ba0" />
 
 ---
 
@@ -58,7 +54,7 @@
 | **配置导出** | 路径：`/storage/emulated/0/Android/data/目标包名/files/installcf_包名_时间戳.json` |
 | **配置导入** | 新文件默认在`/storage/emulated/0/Android/data/目标包名/files/`路径下才能识别。 |
 >配置导入导出支持`个性化选择配置`以及支持使用`文件选择器`（注：不支持导出含自动捕获的包名）
-<img alt="安装防护模块5" src="https://github.com/user-attachments/assets/e4143932-0b70-4f18-9eb8-5c486a86f48e" />
+<img width="1898" height="1920" alt="包com install appinstall xl_edited" src="https://github.com/user-attachments/assets/60a7067f-70b8-424f-8e34-30ec0f2ca3d0" />
 
 ### 权限防护
 
@@ -66,7 +62,7 @@
 | :--- | :--- |
 | **权限虚假授权** | 授权应用列表权限，支持自定义授权其余权限。 |
 | **虚假分享回调** | 虚假分享 官方SDK 回调，使应用认为分享成功。 |
-<img alt="安装防护模块4" src="https://github.com/user-attachments/assets/6c1b9141-dbee-470c-9a02-522e94c8ee22" />
+<img width="1902" height="1920" alt="权限分享com install appinstall xl_edited" src="https://github.com/user-attachments/assets/953d44a4-e321-4f21-bb48-5f841b32fbfb" />
 
 ### 第三方启动跳转/退出拦截
 
@@ -75,7 +71,9 @@
 | **启动拦截** | 提供精细三种控制：真实启动 / 虚假启动/ 取消启动。 |
 | **退出拦截** | 拦截因查询的包触发的退出，(普通/超强)两种模式适配不同场景。 |
 | **黑/白名单** | 同步记录操作，启动拦截支持 `*` 模糊匹配符、`!` 反向排除符。 |
-<img alt="安装防护模块3" src="https://github.com/user-attachments/assets/4edbb368-fa62-4431-9954-8320f3fd4481" />
+<img width="1920" height="1552" alt="启动com install appinstall xl_edited" src="https://github.com/user-attachments/assets/d6a02169-b389-4769-ab22-98193c0c52d8" />
+
+<img width="1899" height="1920" alt="退出com install appinstall xl_edited" src="https://github.com/user-attachments/assets/da01156f-7cbe-4bc7-b739-4153860f3276" />
 
 ### 基础环境隐藏
 
@@ -83,7 +81,7 @@
 | :--- | :--- |
 | **痕迹隐藏** | 隐藏 Root、ADB、Xposed框架等。 |
 | **网络隐藏** | 简单隐藏 VPN 连接及SSL代理配置。 |
-<img alt="安装防护模块2" src="https://github.com/user-attachments/assets/559cb68b-9ffc-4146-9491-16a03a18de89" />
+<img width="1920" height="1920" alt="网络痕迹com install appinstall xl_edited" src="https://github.com/user-attachments/assets/b7502476-b930-42ad-a8b1-834c59b86ebc" />
 
 ### 辅助功能
 
@@ -92,9 +90,14 @@
 | **SELinux 状态伪装** | 伪装 SELinux 模式，绕过系统环境完整性检测。 |
 | **禁止截屏/录屏阻断** | 强行阻断 `FLAG_SECURE`，允许截屏/录屏。 |
 | **应用返回键逻辑替换** | 应对强制锁定界面无法退出(仅适配多Activity架构)。 |
-<img alt="安装防护模块1" src="https://github.com/user-attachments/assets/9ab7cd7b-2125-4f83-a1ed-b7f2120d883d" />
+<img width="1920" height="1322" alt="辅助com install appinstall xl_edited" src="https://github.com/user-attachments/assets/0c6a4b81-a7e5-43cc-a9fb-8da45728a744" />
 
 ---
+
+### ✨ 捐赠打赏
+
+- 赞赏作者：请作者喝杯咖啡~
+- <img width="3072" height="1728" alt="赞赏作者" src="https://github.com/user-attachments/assets/d796f0b3-d82a-4556-beee-bafa91d52ea9" />
 
 
 ## 📋 前置条件
@@ -190,6 +193,11 @@
 
 - **作者主页**：[https://github.com/yijun01/com.install.appinstall.xl](https://github.com/yijun01/com.install.appinstall.xl)
 - **LSPosed 仓库**：[https://modules.lsposed.org/module/com.install.appinstall.xl](https://modules.lsposed.org/module/com.install.appinstall.xl)
+
+### ✨ 捐赠打赏
+
+- 赞赏作者：请作者喝杯咖啡~
+- <img width="3072" height="1728" alt="赞赏作者" src="https://github.com/user-attachments/assets/d796f0b3-d82a-4556-beee-bafa91d52ea9" />
 
 ---
 
